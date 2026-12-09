@@ -56,6 +56,6 @@
 
 <div align="center">
 
-*“am i testing the code or is it testing me?”* 
+“work happens beyond the green squares'
 
 </div>
