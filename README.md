@@ -4,7 +4,7 @@
 - 🧠 LLM Research Intern · BodhAI AI, IIT Madras Startup
 - 🌿 Research Intern · Hanze University of Applied Sciences, Netherlands
 - 🍁 Currently studying B.Tech Data Science Engineering · Manipal Institute of Technology
-- 🎏 Senior Research Member · cryptonitemit.in
+- 🎏 Team Manager & Senior Research Member · cryptonitemit.in
 - 🐟 Check out Kill My Koi Pond, a tiny game I built exactly one day before my Operating Systems exam.
 
 </div>
