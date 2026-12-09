@@ -1,6 +1,6 @@
 <div align="left">
 
-## hi, i’m <span style="color:#ec4556">isha sarvani</span> · @randoduck
+ hi, i’m <span style="color:#ec4556">isha sarvani</span> · @randoduck
 - 🧠 LLM Research Intern · BodhAI AI, IIT Madras Startup
 - 🌿 Research Intern · Hanze University of Applied Sciences, Netherlands
 - 🍁 Currently studying B.Tech Data Science Engineering · Manipal Institute of Technology
@@ -56,6 +56,6 @@
 
 <div align="center">
 
-“work happens beyond the green squares'
+work happens beyond the green squares
 
 </div>
