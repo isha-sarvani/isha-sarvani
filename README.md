@@ -1,22 +1,12 @@
 <div align="left">
 
- hi, i’m <span style="color:#ec4556">isha sarvani</span> · @randoduck
-- 🧠 LLM Research Intern · BodhAI AI, IIT Madras Startup
-- 🌿 Research Intern · Hanze University of Applied Sciences, Netherlands
-- 🍁 Currently studying B.Tech Data Science Engineering · Manipal Institute of Technology
-- 🎏 Team Manager & Senior Research Member · cryptonitemit.in
-- 🐟 Check out Kill My Koi Pond, a tiny game I built exactly one day before my Operating Systems exam.
+ hi, i’m <span style="color:#ec4556">isha sarvani</span> · @isha-sarvani
+-  LLM Research Intern · BodhAI AI, IIT Madras Startup
+-  Research Intern · Hanze University of Applied Sciences, Netherlands
+-  Currently studying B.Tech Data Science Engineering · Manipal Institute of Technology
+-  Team Manager & Senior Research Member · cryptonitemit.in
+-  Check out Kill My Koi Pond, a tiny game I built exactly one day before my Operating Systems exam.
 
-</div>
-
-<p align="center">
-<a href="https://randoduck.github.io/kill-my-koi-pond/">
-<img src="koi_final.gif" height="250px" alt="Kill My Koi Pond">
-</a>
-</p>
-
-
-</div>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://in.linkedin.com/in/isha-sarvani-8b3735266)
 [![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/randoduck)
