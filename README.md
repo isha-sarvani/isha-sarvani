@@ -1,51 +1,26 @@
-<div align="left">
+<samp>
 
- hi, i’m <span style="color:#ec4556">isha sarvani</span> · @isha-sarvani
--  LLM Research Intern · BodhAI AI, IIT Madras Startup
--  Research Intern · Hanze University of Applied Sciences, Netherlands
--  Currently studying B.Tech Data Science Engineering · Manipal Institute of Technology
--  Team Manager & Senior Research Member · cryptonitemit.in
--  Check out Kill My Koi Pond, a tiny game I built exactly one day before my Operating Systems exam.
+### hi there!
 
+> i'm isha sarvani, an LLM research intern @ BodhAI AI (IIT Madras startup) and research intern @ Hanze University, Netherlands.
+<br><br>
+> pursuing B.Tech Data Science Engineering @ Manipal Institute of Technology.
+<br><br>
+> what i do:
+    <br>&emsp; - LLM research @ BodhAI AI
+    <br>&emsp; - research @ Hanze University of Applied Sciences
+    <br>&emsp; - team manager & senior research member @ [cryptonite](https://cryptonitemit.in/)
+    <br>&emsp; - built Kill My Koi Pond one day before my Operating Systems exam
+<br><br>
+> tech stack:
+    <br>&emsp; - Python · TypeScript · JavaScript · C · Java · SQL
+    <br>&emsp; - PyTorch · TensorFlow · scikit-learn · HuggingFace · LangChain
+    <br>&emsp; - Cryptography · Forensics · Binary Analysis · Git · Linux · Django · React · Docker
+<br><br>
+<a href="https://in.linkedin.com/in/isha-sarvani-8b3735266">linkedin</a> · <a href="https://github.com/randoduck">github</a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://in.linkedin.com/in/isha-sarvani-8b3735266)
-[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/randoduck)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![Cryptography](https://img.shields.io/badge/Cryptography-6A0DAD?style=for-the-badge&logo=gnuprivacyguard&logoColor=white)
-![Forensics](https://img.shields.io/badge/Forensics-2E86C1?style=for-the-badge&logo=hackthebox&logoColor=white)
-![Binary Analysis](https://img.shields.io/badge/Binary%20Analysis-0D0D0D?style=for-the-badge&logo=assembly&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+<p align="right">
+  <sub>work happens beyond the green squares.</sub>
+</p>
 
-
-
-
-
-
-
-
-
-
-
-
-</div>
-
-
-<div align="center">
-
-work happens beyond the green squares
-
-</div>
+</samp>
