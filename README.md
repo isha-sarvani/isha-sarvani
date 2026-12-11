@@ -3,7 +3,7 @@
 hi, i'm isha. i'm currently an LLM research intern at [Bodhan.AI](https://bodhan.ai) at the IIT Madras Research Park, and a B.Tech student in Data Science Engineering at Manipal Institute of Technology. 
 
 > side quests
-- **team manager** and senior research member at [cryptonitemit.in](https://cryptonitemit.in), where we dig into cryptography, forensics and binary analysis
+- **team manager** and senior research member at [cryptonitemit.in](https://cryptonitemit.in), one of the top cybersecurity teams in India. 
 - undergraduate research assistant at Manipal Institute of Technology
 - research intern at [Hanze University of Applied Sciences](https://www.hanze.nl/en) in the Netherlands
 
